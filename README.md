@@ -7,6 +7,10 @@ April–November 2026 · Last documented coding session on November 26
 
 My instructors travel to students’ homes. When a student asks “Is my instructor on the way?”, the answer should come from the same class record the instructor updates and the academy uses to check payment and remaining lessons.
 
+<p align="center"><a href="03-premium.png"><img src="03-premium.png" width="420" alt="Option 3 · Premium Experience"></a></p>
+
+*Visual concept selected on July 2, 2026. These are proposed screens.* [Explore the design iterations](DESIGN.md#gallery)
+
 ## One class, three views
 
 | Student | Instructor | Administration |

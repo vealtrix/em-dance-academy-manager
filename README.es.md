@@ -7,6 +7,10 @@ Abril a noviembre de 2026 · Última sesión de programación documentada el 26 
 
 Mis profesoras se desplazan a casa de los alumnos. Cuando alguien pregunta «¿Mi profe ya viene en camino?», la respuesta debería salir de la misma ficha que actualiza la profesora y que usa la academia para comprobar el pago y las clases disponibles.
 
+<p align="center"><a href="03-premium.png"><img src="03-premium.png" width="420" alt="Opción 3 · Premium Experience"></a></p>
+
+*Concepto visual elegido el 2 de julio de 2026. Las pantallas representan el diseño propuesto.* [Ver la evolución visual](DESIGN.es.md#galería)
+
 ## Una clase, tres vistas
 
 | Alumno | Profesora | Administración |

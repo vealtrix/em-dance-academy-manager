@@ -37,6 +37,27 @@ La propuesta elegida conservó el logo original, con «Dance Academy» atravesan
 
 El 30 de junio se propuso empezar con una web adaptable a móviles, vistas por rol, panel básico, aprobación manual de pagos, agenda, créditos y acceso a cursos. La pasarela de pagos, el mapa en vivo y el chat quedaron para después. En Python empezamos por dos preguntas concretas. ¿Cuándo se puede autorizar una clase? ¿Qué significa el saldo disponible?
 
+## Galería
+
+**2 de julio de 2026 · Bocetos de interfaz**  
+Estas tres láminas muestran cómo cambió la propuesta. La opción 3 fue la elegida.
+
+| Exploración inicial | Ajuste de marca | Selección final |
+| --- | --- | --- |
+| [![Primeras alternativas](01-concepts.png)](01-concepts.png) | [![Variantes de marca](02-brand.png)](02-brand.png) | [![Pareja en la bienvenida](03-premium.png)](03-premium.png) |
+| Comparación de fondos claros y oscuros | Ajuste de la composición del logo | Negro y dorado con una pareja en portada |
+
+### Recorrido de la opción 3
+
+1. **Bienvenida.** La pareja presenta la experiencia de baile y la marca EM.
+2. **Presentación.** Se anticipan la agenda, la compra de paquetes, el estado de la clase, el programa virtual y el progreso.
+3. **Elección.** El alumno puede explorar clases personalizadas o el programa grabado.
+4. **Acceso.** Se proponen correo, acceso social, creación de cuenta y exploración como invitado.
+
+[Ampliar el diseño elegido](03-premium.png)
+
+Estas cuatro pantallas corresponden a la entrada del alumno. Las vistas de profesora y administración se describen en el mapa funcional.
+
 ---
 
 [Inicio](README.es.md) · [Diseño](DESIGN.es.md) · [Cronología](HISTORY.es.md) · [Python](PYTHON.es.md) · [Pruebas](TESTS.es.md)

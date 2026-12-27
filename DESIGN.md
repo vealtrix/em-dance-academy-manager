@@ -37,6 +37,27 @@ The selected concept kept the academy鈥檚 original mark, with 鈥淒ance Academy鈥
 
 On June 30 the proposed starting point was a responsive web app with role-based views, a basic dashboard, manual payment review, scheduling, credits and course access. A payment gateway, live maps and internal chat were later options. The Python work began with the smaller questions of whether to authorize a class and what a balance means.
 
+## Gallery
+
+**July 2, 2026 路 Interface mockups**  
+Three boards show how the proposal evolved. Option 3 was selected.
+
+| Initial exploration | Brand revision | Selected direction |
+| --- | --- | --- |
+| [![First concepts](01-concepts.png)](01-concepts.png) | [![Brand alternatives](02-brand.png)](02-brand.png) | [![Welcome screen with a couple](03-premium.png)](03-premium.png) |
+| Light and dark alternatives | Logo composition revision | Black and gold with a dancing couple |
+
+### Option 3 walkthrough
+
+1. **Welcome.** A couple introduces the dance experience and the EM brand.
+2. **Introduction.** The preview covers scheduling, packages, lesson status, virtual programs and progress.
+3. **Choice.** The student chooses between private lessons and a recorded program.
+4. **Access.** The design proposes email, social sign-in, registration and guest exploration.
+
+[Open the selected design at full size](03-premium.png)
+
+These four screens cover student onboarding. Instructor and administration views are described in the functional map.
+
 ---
 
 [Overview](README.md) 路 [Design](DESIGN.md) 路 [Timeline](HISTORY.md) 路 [Python](PYTHON.md) 路 [Tests](TESTS.md)
